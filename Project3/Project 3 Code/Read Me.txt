@@ -1,0 +1,7 @@
+You will need the following packages to run this code:
+Julia
+https://docs.julialang.org/en/v1/manual/installation/
+BloQade
+https://queracomputing.github.io/Bloqade.jl/dev/
+
+The attached code runs a one pulse X gate on 10 qubits. And then a 5 pulse CZ gate on a 2 qubit system.
